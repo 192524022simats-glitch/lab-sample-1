@@ -1,1 +1,1 @@
-# lab-sample-1
+This is a sample lab program for software engineering practical examination
